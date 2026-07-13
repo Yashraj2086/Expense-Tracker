@@ -8,9 +8,7 @@ Technologies Used
 Java
 MySQL
 JDBC
-HikariCP
 REST API Architecture
-Maven (optional)
 
 Features
 Add, modify, delete, and view expenses
